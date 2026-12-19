@@ -61,13 +61,13 @@ npm run build
 - **Tailwind CSS v4** — Utility-first styling wired to semantic CSS variables
 - **Recharts** — Responsive, theme-aware bar and area analytics charts
 - **Tabler Icons (`@tabler/icons-react`)** — Consistent vector iconography across all views
-- **AI App Builder / Assistant**: Built with Google AI Studio (replace or add your personal notes before final submission)
+- **AI App Builder / Assistant**: Built with Google AI Studio.
 
 ---
 
 ## Privacy & Offline Architecture Confirmation
 
 - **Zero Login / Zero Accounts**: Opens directly into the workspace with no authentication gates.
-- **Zero Backend Server**: All logic, analytics, charts, StudyBot queries, and timers execute locally in the browser.
+- **Zero Backend Server**: All logic, analytics, charts, Study bot queries, and timers execute locally in the browser.
 - **Zero API Keys / Zero Secrets**: No external API calls, credentials, or `.env` secrets are required at runtime.
 - **Fictional Sample Data Only**: All optional demo records belong to fictional student **Riya** and contain no real personal information.

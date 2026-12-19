@@ -1,5 +1,4 @@
 # Study Sprint
-***Live app url*** : https://mithun-biz.github.io/Study-sprint/
 
 **Study Sprint** is a 100% offline, browser-based smart study planner built for the **IAIB 2026 StudySprint Screening Project**. It helps students log study blocks accurately, spot neglected subjects and weak topics early, track rolling 7-day goals, stay focused with a drift-free flip-clock timer, and plan exam revision pace—without requiring an account, backend server, or internet connection.
 

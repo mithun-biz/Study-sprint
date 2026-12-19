@@ -13,7 +13,7 @@
 ![Vite](https://img.shields.io/badge/Vite-Bundler-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
 
-**[Launch Live App](https://mithun-biz.github.io/Study-sprint/)** · **[Source Code](https://github.com/mithun-biz/Study-sprint)** · **[2–3 Min Walkthrough Video](ADD_YOUR_VIDEO_LINK_HERE)**
+**[Launch Live App](https://mithun-biz.github.io/Study-sprint/)** · **[Source Code](https://github.com/mithun-biz/Study-sprint)** · **[2–3 Min Walkthrough Video](https://youtu.be/8_QUnccnZGs?si=gswVgyT9JaCVY7-1)**
 
 *No login. No backend. No API keys. Works on desktop (`1440px`) and mobile (`390px`), including Incognito mode.*
 

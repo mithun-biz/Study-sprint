@@ -45,7 +45,12 @@ Study Sprint solves this completely offline in the browser with strict input val
 
 | First-Time Tour (`Studo`) | Mobile Dashboard | Floating Offline `StudyBot` |
 | :---: | :---: | :---: |
-| <img src="screenshots/IMG-20261219-WA0001.jpg" alt="Studo First-Time Guide Bot" width="220" /> | <img src="screenshots/IMG-20261219-WA0002.jpg" alt="Mobile Dashboard" width="220" /> | <img src="screenshots/IMG-20261219-WA0000.jpg" alt="Mobile StudyBot" width="220" /> |
+| <img src="screenshots/IMG_20261219_224754.jpg" alt="Studo First-Time Guide Bot" width="220" /> | <img src="screenshots/IMG_20261219_224913.jpg" alt="Mobile Dashboard" width="220" /> | <img src="screenshots/IMG_20261219_224930.jpg" alt="Mobile StudyBot" width="220" /> |
+
+| Filterable History Cards | Mobile Flip-Clock Timer | Mobile Exam Countdown |
+| :---: | :---: | :---: |
+| <img src="screenshots/IMG_20261219_224856.jpg" alt="Mobile Study History" width="220" /> | <img src="screenshots/IMG_20261219_224834.jpg" alt="Mobile Focus Timer" width="220" /> | <img src="screenshots/IMG_20261219_224811.jpg" alt="Mobile Exam Countdown" width="220" /> |
+
 
 | Filterable History Cards | Mobile Flip-Clock Timer | Mobile Exam Countdown |
 | :---: | :---: | :---: |

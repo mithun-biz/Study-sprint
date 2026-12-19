@@ -1,0 +1,6 @@
+{
+  "name": "Study Sprint",
+  "description": "Study Sprint is a 100% offline, browser-based smart study planner with immersive study environments, strict session validation, analytics, flip-clock focus timer, exam countdowns, Studo intro guide, and an offline StudyBot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -35,21 +35,21 @@ Study Sprint solves this completely offline in the browser with strict input val
 
 | Dashboard, KPIs & Smart Alerts | Study Time per Subject & Activity Trend Charts |
 | :---: | :---: |
-| <img src="screenshots/1000000907.jpg" alt="Desktop Dashboard" width="100%" /> | <img src="screenshots/Screenshot_2026-12-19-22-30-29-53_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Analytics Charts" width="100%" /> |
+| <img src="screenshots/Screenshot_2026-12-19-21-30-50-94_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Dashboard" width="100%" /> | <img src="screenshots/Screenshot_2026-12-19-22-30-29-53_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Analytics Charts" width="100%" /> |
 | **Study History & Multi-Criteria Filters** | **Flip-Clock Focus Timer & Focus Soundscapes** |
-| <img src="screenshots/1000000908.jpg" alt="Desktop Study History" width="100%" /> | <img src="screenshots/1000000909.jpg" alt="Desktop Focus Timer" width="100%" /> |
+| <img src="screenshots/Screenshot_2026-12-19-21-30-53-26_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Study History" width="100%" /> | <img src="screenshots/Screenshot_2026-12-19-21-30-55-56_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Focus Timer" width="100%" /> |
 | **Exam Countdown & Daily Revision Pace** | **Floating Offline StudyBot Assistant** |
-| <img src="screenshots/1000000910.jpg" alt="Desktop Exam Countdown" width="100%" /> | <img src="screenshots/Screenshot_2026-12-19-22-30-03-24_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Floating StudyBot" width="100%" /> |
+| <img src="screenshots/Screenshot_2026-12-19-21-30-59-61_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Exam Countdown" width="100%" /> | <img src="screenshots/Screenshot_2026-12-19-22-30-03-24_bf4e3515e0f5b7143d28533a71ccd2ab.jpg" alt="Desktop Floating StudyBot" width="100%" /> |
 
 ### Mobile Experience (*Observatory Indigo — Responsive `390px` Layout*)
 
 | First-Time Tour (`Studo`) | Mobile Dashboard | Floating Offline `StudyBot` |
 | :---: | :---: | :---: |
-| <img src="screenshots/1000000914.jpg" alt="Studo First-Time Guide Bot" width="220" /> | <img src="screenshots/1000000917.jpg" alt="Mobile Dashboard" width="220" /> | <img src="screenshots/1000000911.jpg" alt="Mobile StudyBot" width="220" /> |
+| <img src="screenshots/IMG-20261219-WA0001.jpg" alt="Studo First-Time Guide Bot" width="220" /> | <img src="screenshots/IMG-20261219-WA0002.jpg" alt="Mobile Dashboard" width="220" /> | <img src="screenshots/IMG-20261219-WA0000.jpg" alt="Mobile StudyBot" width="220" /> |
 
 | Filterable History Cards | Mobile Flip-Clock Timer | Mobile Exam Countdown |
 | :---: | :---: | :---: |
-| <img src="screenshots/1000000920.jpg" alt="Mobile Study History" width="220" /> | <img src="screenshots/1000000923.jpg" alt="Mobile Focus Timer" width="220" /> | <img src="screenshots/1000000926.jpg" alt="Mobile Exam Countdown" width="220" /> |
+| <img src="screenshots/IMG-20261219-WA0003.jpg" alt="Mobile Study History" width="220" /> | <img src="screenshots/IMG-20261219-WA0004.jpg" alt="Mobile Focus Timer" width="220" /> | <img src="screenshots/IMG-20261219-WA0005.jpg" alt="Mobile Exam Countdown" width="220" /> |
 
 ---
 

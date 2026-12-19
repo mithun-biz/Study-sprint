@@ -52,10 +52,6 @@ Study Sprint solves this completely offline in the browser with strict input val
 | <img src="screenshots/IMG_20261219_224856.jpg" alt="Mobile Study History" width="220" /> | <img src="screenshots/IMG_20261219_224834.jpg" alt="Mobile Focus Timer" width="220" /> | <img src="screenshots/IMG_20261219_224811.jpg" alt="Mobile Exam Countdown" width="220" /> |
 
 
-| Filterable History Cards | Mobile Flip-Clock Timer | Mobile Exam Countdown |
-| :---: | :---: | :---: |
-| <img src="screenshots/IMG-20261219-WA0003.jpg" alt="Mobile Study History" width="220" /> | <img src="screenshots/IMG-20261219-WA0004.jpg" alt="Mobile Focus Timer" width="220" /> | <img src="screenshots/IMG-20261219-WA0005.jpg" alt="Mobile Exam Countdown" width="220" /> |
-
 ---
 
 ## Core Requirements Coverage (F1–F6)
